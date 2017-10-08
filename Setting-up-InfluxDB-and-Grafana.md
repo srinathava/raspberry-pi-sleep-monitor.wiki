@@ -1,12 +1,13 @@
-# Setting up InfluxDB
+# Setting up InfluxDB and Grafana
 
-This should be simple:
+The sleep monitor can optionally be setup to log motion and oximeter sats to an InfluxDB database which can then be visualized by Grafana on any web browser.
 
-    sudo apt-get install influxdb-client
+To set up this up, run the following script from this repo:
 
-# Setting up Grafana
+     ./setup_grafana.sh
 
-**IMPORTANT**: Do not use `apt-get` to install Grafana since the latest version in apt is very old. Instead use the .deb files listed at [this github page](https://github.com/fg2it/grafana-on-raspberry). Once downloaded you can use the following command to install it:
+**NOTE** The above script will download and install InfluxDB, Grafana and also configure them according to the setings in this repo. In particular, it will overwrite `/etc/influxdb/influxdb.conf` using the included file of the same name in this repo. If you have an existing InfluxDB installation, you might want to edit the script above to skip this step. Note that the port numbers of an InfluxDB installation by default will not work with the included datasource file `grafana_datasource.json`. If you have an existing InfluxDB installation you wish to use, you will need to modify the following files:
 
-    sudo dpkg -i grafana_4.5.2_armhf.deb
-
+1. `grafana_datasource.json`: Change the port numbers there.
+2. `InfluxDbLogger.py`: Change teh port numberes and user name/passwords in there.
+ 
