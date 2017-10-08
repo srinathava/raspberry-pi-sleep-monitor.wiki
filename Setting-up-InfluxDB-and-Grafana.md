@@ -2,6 +2,8 @@
 
 The sleep monitor can optionally be setup to log motion and oximeter sats to an InfluxDB database which can then be visualized by Grafana on any web browser.
 
+[[images/grafana_dashboard.png]]
+
 To set up this up, run the following script from this repo:
 
      ./setup_grafana.sh
