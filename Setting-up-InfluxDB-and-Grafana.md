@@ -1,4 +1,4 @@
-# Setting up InfluxDB and Grafana
+# Setup
 
 The sleep monitor can optionally be setup to log motion and oximeter sats to an InfluxDB database which can then be visualized by Grafana on any web browser.
 
@@ -10,4 +10,9 @@ To set up this up, run the following script from this repo:
 
 1. `grafana_datasource.json`: Change the port numbers there.
 2. `InfluxDbLogger.py`: Change teh port numberes and user name/passwords in there.
- 
+
+# Use
+
+Once it is setup, you can navigate to:
+
+     http://raspberrypi.local:3000/dashboard/db/sleep-monitor?refresh=5s&orgId=1&from=now-30m&to=now
