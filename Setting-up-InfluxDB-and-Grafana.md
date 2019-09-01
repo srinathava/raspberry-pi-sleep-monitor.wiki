@@ -18,3 +18,7 @@ To set up this up, run the following script from this repo:
 Once it is setup, you can navigate to:
 
      http://raspberrypi.local:3000/dashboard/db/sleep-monitor?refresh=5s&orgId=1&from=now-30m&to=now
+
+# First time setup
+
+The first time you log into the the URL above, you need to configure the data source to use the URL of the Pi. To do this, sign in with the user name and password of your Grafana server. By default, these are "admin/admin". Then edit the data source called "sleep_monitor". Make sure the URL in HTTP settings says something like "http://192.168.1.13:9001".
