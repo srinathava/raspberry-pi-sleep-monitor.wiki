@@ -54,7 +54,7 @@ Now download and build this repo.
 
      cd ~
      mkdir code && cd code
-     git clone https://github.com/srinathava/raspberry-pi-stream-sleep-monitor.git
+     git clone https://github.com/srinathava/raspberry-pi-sleep-monitor.git
      cd raspberry-pi-sleep-monitor
      ./build.sh
      
